@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "crates/ml-kem",
+    "crates/hqc",
+    "crates/ml-dsa",
+    "crates/fn-dsa",
+]
+resolver = "2"
